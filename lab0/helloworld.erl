@@ -1,0 +1,5 @@
+-module(helloworld).
+-export([world/0]).
+
+world() ->
+    io:format("Hello, world!~n").

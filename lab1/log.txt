@@ -1,0 +1,190 @@
+[Train 2] First section acquired: southStation. Accellerating..
+[Train 1] First section acquired: northStation. Accellerating..
+[Train 1] Accelerating to max speed 
+[Train 2] Accelerating to max speed 
+
+[Train 2] Sensor at (10,11) - ACTIVE
+[Train 2] Current section: southStation
+[Train 2] Next section: southStrip
+[Train 2] Section after next: northOvertake
+[Train 2] Approaching strip with switches: (3,11) and (4,9)
+[Train 2] Trying to acquire strip and section after
+[Train 2] Both sections acquired without waiting
+[Train 2] Owns both strip sections
+[Train 2] Setting switch at (3,11) to LEFT
+[Train 2] Setting switch at (4,9) to RIGHT
+
+[Train 2] Sensor at (10,11) - INACTIVE
+[Train 2] Current section: southStation
+
+[Train 2] Sensor at (4,11) - ACTIVE
+[Train 2] Current section: southStation
+[Train 2] On fork sensor
+
+[Train 2] Sensor at (4,11) - INACTIVE
+[Train 2] Current section: southStation
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: southStation
+[Train 2] Restoring switch at (3,11) to RIGHT
+
+[Train 2] Sensor at (4,10) - ACTIVE
+[Train 2] Current section: southStrip
+[Train 2] On fork sensor
+
+[Train 2] Sensor at (4,10) - INACTIVE
+[Train 2] Current section: southStrip
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: southStrip
+[Train 2] Restoring switch at (4,9) to LEFT
+
+[Train 2] Sensor at (10,10) - ACTIVE
+[Train 2] Current section: northOvertake
+[Train 2] Next section: northStrip
+[Train 2] Section after next: northStationFork
+[Train 2] Approaching strip with switches: (15,9) and (17,7)
+[Train 2] Trying to acquire strip and section after
+[Train 2] Both sections acquired without waiting
+[Train 2] Owns both strip sections
+[Train 2] Setting switch at (15,9) to LEFT
+[Train 2] Setting switch at (17,7) to RIGHT
+
+[Train 2] Sensor at (10,10) - INACTIVE
+[Train 2] Current section: northOvertake
+
+[Train 2] Sensor at (15,10) - ACTIVE
+[Train 2] Current section: northOvertake
+[Train 2] On fork sensor
+
+[Train 2] Sensor at (15,10) - INACTIVE
+[Train 2] Current section: northOvertake
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: northOvertake
+[Train 2] Restoring switch at (15,9) to RIGHT
+
+[Train 2] Sensor at (16,7) - ACTIVE
+[Train 2] Current section: northStrip
+[Train 2] On fork sensor
+
+[Train 2] Sensor at (16,7) - INACTIVE
+[Train 2] Current section: northStrip
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: northStrip
+[Train 2] Restoring switch at (17,7) to LEFT
+
+[Train 2] Sensor at (10,7) - ACTIVE
+[Train 2] Current section: northStationFork
+[Train 2] Next section: crossRoad
+[Train 2] At crossroad sensor, acquiring section: crossRoad
+[Train 2] Section acquired
+[Train 2] Accelerating to max speed 
+
+[Train 2] Sensor at (10,7) - INACTIVE
+[Train 2] Current section: northStationFork
+
+[Train 2] Sensor at (6,7) - ACTIVE
+[Train 2] Current section: northStationFork
+[Train 2] On fork sensor
+
+[Train 2] Sensor at (6,7) - INACTIVE
+[Train 2] Current section: northStationFork
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: northStationFork
+
+// From terminal
+❯❯ jcp 0 50 2>&1 log.txt
+[Train 1] First section acquired: northStation. Accellerating..
+[Train 2] First section acquired: southStation. Accellerating..
+[Train 1] Accelerating to max speed
+[Train 2] Accelerating to max speed
+SetSpeed 1 0     ok
+SetSpeed 2 50     ok
+     train 2, sensor at (10,11) active
+
+[Train 2] Sensor at (10,11) - ACTIVE
+[Train 2] Current section: southStation
+[Train 2] Next section: southStrip
+[Train 2] Section after next: northOvertake
+[Train 2] Approaching strip with switches: (3,11) and (4,9)
+[Train 2] Trying to acquire strip and section after
+[Train 2] Both sections acquired without waiting
+[Train 2] Owns both strip sections
+[Train 2] Setting switch at (3,11) to LEFT
+SetSwitch 3 11 LeftSwitch     ok
+[Train 2] Setting switch at (4,9) to RIGHT
+SetSwitch 4 9 RightSwitch     ok
+     train 2, sensor at (10,11) inactive
+
+[Train 2] Sensor at (10,11) - INACTIVE
+[Train 2] Current section: southStation
+     train 2, sensor at (4,11) active
+
+[Train 2] Sensor at (4,11) - ACTIVE
+[Train 2] Current section: southStation
+[Train 2] On fork sensor
+     train 2, sensor at (4,11) inactive
+
+[Train 2] Sensor at (4,11) - INACTIVE
+[Train 2] Current section: southStation
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: southStation
+[Train 2] Restoring switch at (3,11) to RIGHT
+SetSwitch 3 11 RightSwitch     ok
+     train 2, sensor at (4,10) active
+
+[Train 2] Sensor at (4,10) - ACTIVE
+[Train 2] Current section: southStrip
+[Train 2] On fork sensor
+     train 2, sensor at (4,10) inactive
+
+[Train 2] Sensor at (4,10) - INACTIVE
+[Train 2] Current section: southStrip
+[Train 2] On fork sensor
+[Train 2] Tail exiting fork - restoring switch and releasing section
+[Train 2] Releasing section: southStrip
+[Train 2] Restoring switch at (4,9) to LEFT
+victo@battlestation:~/studies/TDA384/tda384-laborations/lab1
+❯❯ jcp 0 50 2>&1 > log.txt
+SetSpeed 1 0     ok
+SetSpeed 2 50     ok
+     train 2, sensor at (10,11) active
+SetSwitch 3 11 LeftSwitch     ok
+SetSwitch 4 9 RightSwitch     ok
+     train 2, sensor at (10,11) inactive
+     train 2, sensor at (4,11) active
+     train 2, sensor at (4,11) inactive
+SetSwitch 3 11 RightSwitch     ok
+     train 2, sensor at (4,10) active
+     train 2, sensor at (4,10) inactive
+     train 2, sensor at (10,10) active
+     train 2, sensor at (10,10) inactive
+SetSwitch 4 9 LeftSwitch     ok
+SetSwitch 15 9 LeftSwitch     ok
+SetSwitch 17 7 RightSwitch     ok
+     train 2, sensor at (15,10) active
+     train 2, sensor at (15,10) inactive
+SetSwitch 15 9 RightSwitch     ok
+     train 2, sensor at (16,7) active
+     train 2, sensor at (16,7) inactive
+     train 2, sensor at (10,7) active
+     train 2, sensor at (10,7) inactive
+SetSwitch 17 7 LeftSwitch     ok
+SetSpeed 2 50     ok
+     train 2, sensor at (6,7) active
+     train 2, sensor at (6,7) inactive
+[Train 2] ERROR: java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "pk" is null
+java.lang.NullPointerException: Cannot invoke "Object.hashCode()" because "pk" is null
+        at java.base/java.util.ImmutableCollections$MapN.probe(ImmutableCollections.java:1328)
+        at java.base/java.util.ImmutableCollections$MapN.get(ImmutableCollections.java:1242)
+        at TrainBehaviour.handleSensorEvent(Lab1.java:142)
+        at TrainBehaviour.run(Lab1.java:108)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+     train 2, sensor at (12,3) active
+     train 2, sensor at (12,3) inactive
+     Fatal error for train 2 : train collision
+Fatal error for train 2 : train collision
